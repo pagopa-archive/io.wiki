@@ -7,18 +7,18 @@ We're a distributed, remote-first team where people are allowed and encouraged t
 1. All written communication happens in Italian (we should communicate in English but we're not there yet). However we should strive to write as much technical documentation in English as possible.
 1. Use **asynchronous communication** when possible (stories/email/Slack).
 1. Stories are preferred over email, email is preferred over Slack, and people should be able to do their work without getting interrupted by chat.
-1. To use email instead of chat it is OK to send an internal email that contains only a short message, similar as you would use in chat. Save time by not including a salutation like 'Hi Emma,' and first write the subject of the email which you copy and paste into the body. You are not expected to be available all the time. It is perfectly fine not to respond to emails and chat mentions until your planned work hours.
+1. When sending email instead of starting a chat it is OK to send an internal email that contains only a short message, similar as you would use in chat. Save time by not including a salutation like 'Hi Emma,' and first write the subject of the email which you copy and paste into the body. You are not expected to be available all the time. It is perfectly fine not to respond to emails and chat mentions until your planned work hours.
 1. Sometimes synchronous communication is the better option, but do not default to it. For example, a video call can clear things up quickly when you are blocked. See the guidelines on video chats for more detail.
 1. It is very OK to ask as many questions as you have, but ask them so many people can answer them and many people see the answer (so use stories or public chat channels instead of private messages or one-on-one emails) and make sure you document the answers.
 1. If you mention something (a pull request, story, commit, web page, comment, etc.) please include a link to it.
 1. All project data should be **shareable** by default. Don't use a local text file but rather leave comments on a story or in a shared Google doc.
 1. It is OK to bring an issue to someone's attention with a CC ("cc @user"), but CCs alone are not enough if specific action is needed from someone. The mentioned user may read the issue and take no further action. If you need something, please explicitly communicate your need along with @ mentioning who you need it from.
 1. Avoid creating private groups for internal discussions:
-    1. It's disturbing (all user in the group get notified for each message).
-    1. It's not searchable.
-    1. It's not shareable: there is no way to add people in the group (and this often leads to multiple groups creation).
-    1. They don't have a subject, so everyone has to remember the topic of each private group based on the participants, or open the group again to read the content.
-    1. History is lost when leaving the group.
+   1. It's disturbing (all user in the group get notified for each message).
+   1. It's not searchable.
+   1. It's not shareable: there is no way to add people in the group (and this often leads to multiple groups creation).
+   1. They don't have a subject, so everyone has to remember the topic of each private group based on the participants, or open the group again to read the content.
+   1. History is lost when leaving the group.
 1. Use [low-context communications](https://en.wikipedia.org/wiki/High-context_and_low-context_cultures) by being explicit in your communications. We are a remote-first team. Provide as much context as possible to avoid confusion.
 
 ### Email
@@ -41,8 +41,8 @@ We're a distributed, remote-first team where people are allowed and encouraged t
 1. Feel free to send a colleague a link to these guidelines if the communication in Slack should be done asynchronously.
 1. If you are having a hard time keeping up with messages, you can update your preferences to have Slack email you all notifications. To change the setting, go to `Preferences > Notifications > When I'm not active on desktop...` and `send me email notifications`.
 1. **Please avoid using @here or @channel unless this is about something urgent and important.** In chat try to keep the use of keywords that mention the whole channel to a minimum. They should only be used for pings that are both urgent and important, not just important. By overusing channel mentions you make it harder to respond to personal mentions in a timely manner since people get pinged too frequently. If something is urgent and important:
-    1. Use `@here` to notify all currently active members in the room. Please only use `@here` if the message is important and urgent.
-    1. Use `@channel` to notify ALL members in the room, irrespective of away status.
+   1. Use `@here` to notify all currently active members in the room. Please only use `@here` if the message is important and urgent.
+   1. Use `@channel` to notify ALL members in the room, irrespective of away status.
 1. If something is important but not urgent - like complimenting or encouraging the entire team - use email or post in the channel without @-mentioning the team.
 1. If you agree in a message to start a video call (typically by asking "Call?") the person that didn't leave the last comment starts the call. So either respond to the "Call?" request with a video link or say "Yes" and let the other person start it. Don't say "Yes" and start a call 5 seconds later since it is likely you'll both be creating a video call link at the same time.
 1. The usage of ChatBots for integrations can sometimes depend upon the name of the channel. You should consult the channel about such integrations before changing the name of commonly used / popular channels in order to avoid inadvertently breaking integrations.
@@ -58,14 +58,14 @@ organization. The Slack organization is open and anybody can join it.
 
 The IO team hangs out in the following channels:
 
-* `#io-dev` - this is where most development activity happens, join this channel if you're actively contributing to the project
-* `#io-infra` - activity about the infrastructure that keeps IO up
-* `#io-handbook` - this is where we discuss about this handbook and propose changes
-* `#io-questions` - general questions about the project, this is a good place to ask questions about integrating with IO
-* `#io-random` - random discussions, sharing of interesting articles, chitchat
-* `#io-status` - this is populated by bots, sharing various alerts and status reports
-* `#io-ci` - this is populated by bots, sharing the status of our CI builds
-* `#io-github` - this is populated by bots, sharing the status of our Github activity
+- `#io-dev` - this is where most development activity happens, join this channel if you're actively contributing to the project
+- `#io-infra` - activity about the infrastructure that keeps IO up
+- `#io-handbook` - this is where we discuss about this handbook and propose changes
+- `#io-questions` - general questions about the project, this is a good place to ask questions about integrating with IO
+- `#io-random` - random discussions, sharing of interesting articles, chitchat
+- `#io-status` - this is populated by bots, sharing various alerts and status reports
+- `#io-ci` - this is populated by bots, sharing the status of our CI builds
+- `#io-github` - this is populated by bots, sharing the status of our Github activity
 
 ### Weekly Review and Planning calls
 
@@ -73,33 +73,32 @@ The IO team hangs out in the following channels:
 1. We use Google Hangout
 1. It is OK to talk over people or interrupt people to ask questions, cheer for them or show your compassion. This encourages more conversation and feedback in the call. Also see the interruption item in the video calls below.
 1. The sprint planning and review call is structured as follows:
-    1. We start with some greetings and chitchat while we wait for all the participants to join (max 5 minutes).
-    1. We start reviewing each story in the the backlog from the top (first the work in progress stories, then the unstarted stories).
-    1. Since the backlog is looooong and we don't have all day, we try to keep the discussion of each story short (usually under 5 minutes) - this is also as a form of respect to the participants' time as the discussion of a single story usually happens between 2-3 people (agains 10+ participating in the call).
-    1. If a story is labeled `on-hold` we skip it, unless somebody has some reason to un-hold it.
-    1. If the story is still in progress, the story owner updates the rest of the team about the status. The story gets updated in case some blockers emerge.
-    1. Stories get updated or new stories get created right away in case the scope of an existing story is incomplete.
-    1. Any decision or clarification about a story gets written down in a comment for that story for future reference (also because there may be some team member missing during the call and they would miss this information if we don't write it down).
-    1. If a story has been delivered and not yet accepted or rejected, if it's possible to verify its status quickly, we do it by accepting or rejecting it right away.
-    1. We try to keep technical discussions about a story outside this call (either in the story comments, in its PR comments or with a dedicated call).
-    1. When we completed reviewing the current stories, we proceed reviewing the topmost unstarted stories (usually around 10-15, depending on how many people will be contributing to the next sprint).
-    1. If there is a clear owner for a story we assign it right away, or else it's up to anybody whishing to work on that story to assign it to himself.
-    1. During the review of unstarted stories we try also to reorder the stories based on the updated priorities (this happens frequently when we have new releases or some critical bugs emerge).
-    1. At the end of the review there may be the need to discuss further about a specific story or issue, in this case all participants that are not involved in the discussion can drop off the call.
-    1. The review and planning that happens during this call is not set in stone, during the following days we may reprioritize or add stories if some critical issue comes up or if we find out that some planned story can't be worked on due to a blocker. 
-    
+   1. We start with some greetings and chitchat while we wait for all the participants to join (max 5 minutes).
+   1. We start reviewing each story in the the backlog from the top (first the work in progress stories, then the unstarted stories).
+   1. Since the backlog is looooong and we don't have all day, we try to keep the discussion of each story short (usually under 5 minutes) - this is also as a form of respect to the participants' time as the discussion of a single story usually happens between 2-3 people (agains 10+ participating in the call).
+   1. If a story is labeled `on-hold` we skip it, unless somebody has some reason to un-hold it.
+   1. If the story is still in progress, the story owner updates the rest of the team about the status. The story gets updated in case some blockers emerge.
+   1. Stories get updated or new stories get created right away in case the scope of an existing story is incomplete.
+   1. Any decision or clarification about a story gets written down in a comment for that story for future reference (also because there may be some team member missing during the call and they would miss this information if we don't write it down).
+   1. If a story has been delivered and not yet accepted or rejected, if it's possible to verify its status quickly, we do it by accepting or rejecting it right away.
+   1. We try to keep technical discussions about a story outside this call (either in the story comments, in its PR comments or with a dedicated call).
+   1. When we completed reviewing the current stories, we proceed reviewing the topmost unstarted stories (usually around 10-15, depending on how many people will be contributing to the next sprint).
+   1. If there is a clear owner for a story we assign it right away, or else it's up to anybody whishing to work on that story to assign it to himself.
+   1. During the review of unstarted stories we try also to reorder the stories based on the updated priorities (this happens frequently when we have new releases or some critical bugs emerge).
+   1. At the end of the review there may be the need to discuss further about a specific story or issue, in this case all participants that are not involved in the discussion can drop off the call.
+   1. The review and planning that happens during this call is not set in stone, during the following days we may reprioritize or add stories if some critical issue comes up or if we find out that some planned story can't be worked on due to a blocker.
 
 ### Video Calls
 
 1. Use video calls if you find yourself going back and forth in an issue/via email or over chat. Rule of thumb: if you have gone **back and forth 3 times**, it's time for a video call.
 1. Sometimes it's better to not have a video call. Consider these tradeoffs:
-    1. It is difficult (or impossible) to multi-task in a video call.
-    1. It may be more efficient to have an async conversation in an issue, depending on the topic.
-    1. A video call is limited in time: a conversation in an issue can start or stop at any time, whenever there's interest. It is async.
-    1. A video call is limited in people: you can invite anybody into an async conversation at any time in an issue. You don't have to know who are the relevant parties ahead of time. Everyone can contribute at any time. A video call is limited to invited attendees (and those who have accepted).
-    1. You can easily "promote" an async conversation from an issue to a video call, as needed. The reverse is harder. So there is lower risk to start with an async conversation.
-    1. For a newcomer to the conversation, it's easier and more efficient to parse an issue, than to read a video transcript or watch it.
-    1. Conversations in issues and stories are easily searchable. Video calls are not.
+   1. It is difficult (or impossible) to multi-task in a video call.
+   1. It may be more efficient to have an async conversation in an issue, depending on the topic.
+   1. A video call is limited in time: a conversation in an issue can start or stop at any time, whenever there's interest. It is async.
+   1. A video call is limited in people: you can invite anybody into an async conversation at any time in an issue. You don't have to know who are the relevant parties ahead of time. Everyone can contribute at any time. A video call is limited to invited attendees (and those who have accepted).
+   1. You can easily "promote" an async conversation from an issue to a video call, as needed. The reverse is harder. So there is lower risk to start with an async conversation.
+   1. For a newcomer to the conversation, it's easier and more efficient to parse an issue, than to read a video transcript or watch it.
+   1. Conversations in issues and stories are easily searchable. Video calls are not.
 1. Having pets, children, significant others, friends, and family visible during video chats is encouraged. If they are human, ask them to wave at your remote team member to say "Hi".
 1. We prefer Google Hangout.
 1. For meetings that are scheduled via calendar there is automatically a Google Hangouts URL added. This is the meeting place. Having a URL in advance is much more reliable than trying to call via Hangouts as the meeting start.
