@@ -1,3 +1,3 @@
-- [[Handbook]]
+- [[Handbook:]]
   - [[General Guidelines]]
   - [[How To Use This Handbook]]
